@@ -1,15 +1,14 @@
 import logo from './logo.svg';
 import './App.css';
 import '../src/styles/style.css'
-import Dashboard from './companter/Dashbord';
-
+import Dashboard from './components/Dashbord';
 
 
 
 function App() {
   return (
-    <div className="App">
-  <Dashboard/>
+    <div>
+      <Dashboard/>
     </div>
   );
 }
