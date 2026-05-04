@@ -262,7 +262,7 @@ function LineChartCanvas({ data, maxY }) {
       },
     });
     return () => chartRef.current?.destroy();
-  }, []);
+  }, [data,maxY]);
 
   return <canvas ref={canvasRef} />;
 }
@@ -456,7 +456,7 @@ export default function Dashboard() {
 
         <div className="footer">
           © 2021, made with ❤️ by{" "}
-          <a href="#">Creative Tim</a> for a better web.
+          <a href="/home">Creative Tim</a> for a better web.
         </div>
       </div>
     </div>
